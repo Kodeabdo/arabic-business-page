@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مخبز الواحة</title>
+<meta name="description" content="صفحة جاهزة للمحلات الصغيرة بالعربي والإنجليزي">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <strong data-k="name"></strong>
+    <button class="lang" id="lang" type="button" data-k="langSwitch"></button>
+  </header>
+
+  <div class="hero">
+    <h1 data-k="name"></h1>
+    <p data-k="tagline"></p>
+    <a class="btn" id="cta" data-k="cta" target="_blank" rel="noopener"></a>
+  </div>
+
+  <section>
+    <h2 data-k="servicesTitle"></h2>
+    <div class="grid" id="services"></div>
+  </section>
+
+  <section>
+    <h2 data-k="hoursTitle"></h2>
+    <table id="hours"></table>
+  </section>
+
+  <section>
+    <h2 data-k="findTitle"></h2>
+    <p data-k="address"></p>
+    <div class="actions">
+      <a class="btn ghost" id="map" data-k="mapText" target="_blank" rel="noopener"></a>
+      <a class="btn ghost" id="call" data-k="callText"></a>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; <span id="year"></span> <span data-k="name"></span> · Built with <a href="https://github.com/Kodeabdo/arabic-business-page">arabic-business-page</a></p>
+  </footer>
+</div>
+<a class="float" id="float" target="_blank" rel="noopener" aria-label="WhatsApp">WhatsApp</a>
+
+<script src="site.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
